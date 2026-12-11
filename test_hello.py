@@ -10,7 +10,7 @@ class TestHello(unittest.TestCase):
         buf = io.StringIO()
         with redirect_stdout(buf):
             hello.main()
-        self.assertEqual(buf.getvalue(), "hello world\n")
+        self.assertEqual(buf.getvalue(), "hello world\nこんにちは世界\n")
 
 
 if __name__ == "__main__":
